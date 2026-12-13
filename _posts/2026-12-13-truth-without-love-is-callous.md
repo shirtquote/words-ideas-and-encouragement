@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Truth Without Love Is Callous"
+title: "Truth without love is callous"
 date: 2026-12-13 21:16:24 +0000
 categories: truth love
 ---
