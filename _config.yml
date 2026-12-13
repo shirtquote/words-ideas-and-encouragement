@@ -1,0 +1,17 @@
+title: Words, Ideas, and Encouragement
+description: A thoughtful place for essays, observations, and encouragement.
+author: Words by shirtquote
+url: "https://shirtquote.github.io"
+baseurl: "/words-ideas-and-encouragement"
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+header_pages:
+  - about.md
+
+show_excerpts: true
+

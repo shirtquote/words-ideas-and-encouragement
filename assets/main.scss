@@ -1,0 +1,33 @@
+---
+---
+
+@import "minima";
+
+:root {
+  --accent: #315c47;
+  --ink: #202622;
+  --paper: #fbfaf7;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.site-header {
+  border-top: 5px solid var(--accent);
+}
+
+.site-title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--accent);
+}
+
+.post-title,
+.page-heading {
+  letter-spacing: -0.03em;
+}
