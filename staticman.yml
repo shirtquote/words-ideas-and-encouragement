@@ -1,0 +1,20 @@
+allowedFields:
+  - name
+  - email
+  - message
+branch: main
+commitMessage: "Add approved comment"
+filename: "comment-{@timestamp}"
+format: yml
+generatedFields:
+  date:
+    type: date
+    options:
+      format: timestamp-seconds
+moderation: true
+name: Words, Ideas, and Encouragement
+path: "_data/comments/{options.slug}"
+requiredFields:
+  - name
+  - email
+  - message

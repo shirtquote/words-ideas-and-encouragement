@@ -31,3 +31,80 @@ a {
 .page-heading {
   letter-spacing: -0.03em;
 }
+
+.comments {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d9ddd8;
+}
+
+.comments h2 {
+  margin-bottom: 1.25rem;
+}
+
+.comment {
+  margin-bottom: 1.25rem;
+  padding: 1rem;
+  background: #f4f3ef;
+  border-left: 3px solid var(--accent);
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.comment-meta time,
+.comments-empty,
+.comment-note,
+.comment-form label span {
+  color: #687069;
+}
+
+.comment-content p:last-child {
+  margin-bottom: 0;
+}
+
+.comment-form {
+  max-width: 40rem;
+}
+
+.comment-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.comment-form label span {
+  font-weight: 400;
+}
+
+.comment-form input,
+.comment-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #abb3ac;
+  border-radius: 3px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.comment-form textarea {
+  resize: vertical;
+}
+
+.comment-form button {
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 3px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -1,0 +1,46 @@
+<section class="comments" aria-labelledby="comments-heading">
+  <h2 id="comments-heading">Comments</h2>
+
+  {% assign post_comments = site.data.comments[page.slug] %}
+  {% if post_comments %}
+    {% assign post_comments = post_comments | sort: "date" %}
+    {% for comment in post_comments %}
+      {% assign comment_data = comment[1] %}
+      <article class="comment">
+        <div class="comment-meta">
+          <strong>{{ comment_data.name | escape }}</strong>
+          <time datetime="{{ comment_data.date | date_to_xmlschema }}">
+            {{ comment_data.date | date: "%b %-d, %Y" }}
+          </time>
+        </div>
+        <div class="comment-content">{{ comment_data.message | markdownify }}</div>
+      </article>
+    {% endfor %}
+  {% else %}
+    <p class="comments-empty">There are no published comments yet.</p>
+  {% endif %}
+
+  <h3>Leave a comment</h3>
+  <p class="comment-note">Comments are held for approval before being published.</p>
+  <form class="comment-form" method="post"
+        action="https://api.staticman.net/v3/entry/github/shirtquote/words-ideas-and-encouragement/main/comments">
+    <input name="options[slug]" type="hidden" value="{{ page.slug }}">
+    <input name="options[redirect]" type="hidden"
+           value="{{ page.url | absolute_url }}">
+
+    <p>
+      <label for="comment-name">Name</label>
+      <input id="comment-name" name="fields[name]" type="text" required>
+    </p>
+    <p>
+      <label for="comment-email">Email <span>(never published)</span></label>
+      <input id="comment-email" name="fields[email]" type="email" required>
+    </p>
+    <p>
+      <label for="comment-message">Comment</label>
+      <textarea id="comment-message" name="fields[message]" rows="5" required></textarea>
+    </p>
+
+    <button type="submit">Submit for approval</button>
+  </form>
+</section>
