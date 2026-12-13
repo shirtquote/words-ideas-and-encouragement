@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Belief That or Belief In?"
+title: "Belief that or Belief in?"
 date: 2026-12-13 21:31:17 +0000
 categories: faith belief
 ---
